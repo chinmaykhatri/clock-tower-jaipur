@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Clock Tower Jaipur | Bar & Kitchen - A premium lounge featuring live music, signature cocktails, and indoor-outdoor seating near Moti Doongri Road, Jaipur. Rated 4.5★ with 1,100+ reviews.">
+    <meta name="keywords"
+        content="Clock Tower Jaipur, bar in Jaipur, lounge Jaipur, cocktails, live music, Moti Doongri Road, best bar Jaipur">
+    <title>Clock Tower Jaipur | Bar & Kitchen — Premium Lounge & Live Music</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- EmailJS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%231a1a1a'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='serif' font-size='40' fill='%23c9a55c'%3ECT%3C/text%3E%3C/svg%3E">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">Clock <span>Tower</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#highlights">Experience</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-contact">
+                <a href="tel:+917303593339" class="nav-phone">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    073035 93339
+                </a>
+                <a href="#contact" class="btn btn-primary">Reserve Table</a>
+            </div>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="images/bar-1.jpg" alt="Clock Tower Bar Interior"
+                    onerror="this.src='https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1360'">
+            </div>
+            <div class="hero-slide">
+                <img src="images/interior-1.jpg" alt="Clock Tower Lounge Area"
+                    onerror="this.src='https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1360'">
+            </div>
+            <div class="hero-slide">
+                <img src="images/outdoor-1.jpg" alt="Clock Tower Outdoor Seating"
+                    onerror="this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1360'">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                <span>4.5 Star Rated • 1,100+ Reviews</span>
+            </div>
+
+            <h1>Clock Tower Jaipur</h1>
+            <p class="hero-subtitle">Bar & Kitchen · Live Music · Premium Cocktails</p>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                    </svg>
+                    Reserve a Table
+                </a>
+                <a href="#gallery" class="btn btn-light">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                        <circle cx="8.5" cy="8.5" r="1.5" />
+                        <polyline points="21 15 16 10 5 21" />
+                    </svg>
+                    View Gallery
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">1,100+</div>
+                    <div class="stat-label">Happy Reviews</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.5★</div>
+                    <div class="stat-label">Google Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">12 PM</div>
+                    <div class="stat-label">Opens Daily</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <a href="#about">
+                <span>Scroll</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images fade-in-left">
+                    <div class="about-img">
+                        <img src="images/bar-1.jpg" alt="Clock Tower Bar Counter"
+                            onerror="this.src='https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800'">
+                    </div>
+                    <div class="about-img">
+                        <img src="images/outdoor-1.jpg" alt="Outdoor Garden Seating"
+                            onerror="this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800'">
+                    </div>
+                    <div class="about-img">
+                        <img src="images/interior-1.jpg" alt="Cozy Interior"
+                            onerror="this.src='https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=800'">
+                    </div>
+                </div>
+
+                <div class="about-content fade-in-right">
+                    <h2>Where Elegance Meets <span>Good Times</span></h2>
+                    <p class="about-text">
+                        Located in the heart of Jaipur at Peelwa Garden near Moti Doongri Road, Clock Tower Jaipur | Bar
+                        & Kitchen offers a refined yet relaxed atmosphere for those seeking exceptional drinks, live
+                        entertainment, and memorable dining experiences.
+                    </p>
+                    <p class="about-text">
+                        With both indoor and outdoor seating options, our venue caters to intimate dinners, group
+                        celebrations, and everything in between. Our curated selection of cocktails—including our
+                        signature Mango Beer—pairs perfectly with an evening of live music and great company.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 18V5l12-2v13" />
+                                    <circle cx="6" cy="18" r="3" />
+                                    <circle cx="18" cy="16" r="3" />
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Live Music</h4>
+                                <p>Weekly performances</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 22h8M12 6v2m0 12v-2m0 0a4 4 0 0 0 0-8m0 8a4 4 0 0 1 0-8" />
+                                    <path d="M12 2a2 2 0 0 0-2 2v2h4V4a2 2 0 0 0-2-2z" />
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Craft Cocktails</h4>
+                                <p>Signature drinks</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                    <polyline points="9 22 9 12 15 12 15 22" />
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Indoor & Outdoor</h4>
+                                <p>Flexible seating</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Group Friendly</h4>
+                                <p>Perfect for gatherings</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">Make a Reservation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights section-padding" id="highlights">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>The Clock Tower Experience</h2>
+                <p>From handcrafted cocktails to live performances, discover what makes us one of Jaipur's favorite
+                    destinations.</p>
+            </div>
+
+            <div class="highlights-grid">
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8 22h8M12 6v2m0 12v-2m0 0a4 4 0 0 0 0-8m0 8a4 4 0 0 1 0-8" />
+                            <path d="M12 2a2 2 0 0 0-2 2v2h4V4a2 2 0 0 0-2-2z" />
+                        </svg>
+                    </div>
+                    <h3>Signature Cocktails</h3>
+                    <p>Our bartenders craft exceptional cocktails, including our popular Mango Beer and house specials
+                        that keep guests coming back.</p>
+                </div>
+
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18V5l12-2v13" />
+                            <circle cx="6" cy="18" r="3" />
+                            <circle cx="18" cy="16" r="3" />
+                        </svg>
+                    </div>
+                    <h3>Live Performances</h3>
+                    <p>Enjoy live music and performances that set the perfect ambiance for your evening, from acoustic
+                        sets to energetic nights.</p>
+                </div>
+
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                            <line x1="6" y1="1" x2="6" y2="4" />
+                            <line x1="10" y1="1" x2="10" y2="4" />
+                            <line x1="14" y1="1" x2="14" y2="4" />
+                        </svg>
+                    </div>
+                    <h3>Curated Wine & Beer</h3>
+                    <p>A thoughtfully curated selection of wines, beers, and spirits to complement every palate and
+                        dining occasion.</p>
+                </div>
+
+                <div class="highlight-card fade-in">
+                    <div class="highlight-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707" />
+                            <circle cx="12" cy="12" r="4" />
+                        </svg>
+                    </div>
+                    <h3>Garden Ambiance</h3>
+                    <p>Our outdoor seating in Peelwa Garden offers a tranquil escape with lush greenery and ambient
+                        lighting for al fresco dining.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Our Space</h2>
+                <p>Take a visual tour of Clock Tower's elegant interiors, cozy outdoor seating, and vibrant atmosphere.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in" data-index="0">
+                    <img src="images/bar-1.jpg" alt="Main Bar Counter"
+                        onerror="this.src='https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800'">
+                    <div class="gallery-overlay">
+                        <span>Main Bar</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-index="1">
+                    <img src="images/interior-1.jpg" alt="Indoor Dining Area"
+                        onerror="this.src='https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=800'">
+                    <div class="gallery-overlay">
+                        <span>Indoor Dining</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-index="2">
+                    <img src="images/outdoor-1.jpg" alt="Outdoor Garden Seating"
+                        onerror="this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800'">
+                    <div class="gallery-overlay">
+                        <span>Garden Terrace</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-index="3">
+                    <img src="images/lounge-1.jpg" alt="Lounge Seating"
+                        onerror="this.src='https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800'">
+                    <div class="gallery-overlay">
+                        <span>Lounge Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-index="4">
+                    <img src="images/evening-1.jpg" alt="Evening Ambiance"
+                        onerror="this.src='https://images.unsplash.com/photo-1525268323446-0505b6fe7778?w=800'">
+                    <div class="gallery-overlay">
+                        <span>Evening Vibe</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-index="5">
+                    <img src="images/terrace-1.jpg" alt="Curtained Terrace"
+                        onerror="this.src='https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800'">
+                    <div class="gallery-overlay">
+                        <span>Private Terrace</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section-padding" id="reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <div class="section-header" style="margin-bottom: 0; text-align: left;">
+                    <h2>Guest Reviews</h2>
+                    <p>See what our visitors have to say about their experience at Clock Tower.</p>
+                </div>
+
+                <div class="reviews-rating">
+                    <div class="rating-number">4.5</div>
+                    <div class="rating-details">
+                        <div class="rating-stars">
+                            <svg viewBox="0 0 24 24">
+                                <polygon fill="currentColor"
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            <svg viewBox="0 0 24 24">
+                                <polygon fill="currentColor"
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            <svg viewBox="0 0 24 24">
+                                <polygon fill="currentColor"
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            <svg viewBox="0 0 24 24">
+                                <polygon fill="currentColor"
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            <svg viewBox="0 0 24 24">
+                                <polygon fill="currentColor" opacity="0.4"
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                        </div>
+                        <span class="rating-count">Based on 1,162 Google reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <div class="review-quote">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21c0 1 0 1 1 1z" />
+                            <path
+                                d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" />
+                        </svg>
+                    </div>
+                    <div class="review-stars">
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <p class="review-text">"Nice place near Clock Tower with both indoor and outdoor seating. We went on
+                        a weekend evening—there was live music and a good vibe. Tried the Mango Beer and a couple of
+                        cocktails, everything was well-made. Service was prompt. Parking was easy."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <h4>Rahul M.</h4>
+                            <span>Local Guide • 2 months ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card fade-in">
+                    <div class="review-quote">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21c0 1 0 1 1 1z" />
+                            <path
+                                d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" />
+                        </svg>
+                    </div>
+                    <div class="review-stars">
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <p class="review-text">"Visited with friends for a casual Sunday hangout. The atmosphere is cozy but
+                        still feels upmarket. Ordered some bar bites to go with our drinks. Staff was attentive and the
+                        music added to the overall experience. Reservations helped us get a good table."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">P</div>
+                        <div class="author-info">
+                            <h4>Priya S.</h4>
+                            <span>5 reviews • 1 month ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card fade-in">
+                    <div class="review-quote">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21c0 1 0 1 1 1z" />
+                            <path
+                                d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" />
+                        </svg>
+                    </div>
+                    <div class="review-stars">
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <polygon fill="currentColor" opacity="0.4"
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <p class="review-text">"We were exploring Jaipur and stopped here after visiting nearby spots.
+                        Trendy interiors, decent cocktail menu, and relaxed seating. It's a good mix of casual and
+                        refined—worked well for our group. Valet parking was convenient."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Aditya K.</h4>
+                            <span>Tourist • 3 weeks ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-in-left">
+                    <h2>Visit <span>Clock Tower</span></h2>
+                    <p class="contact-intro">We'd love to host you. Walk-ins welcome, but reservations are recommended
+                        for weekends and special occasions.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>Bungalow 2, Peelwa Garden, Clock Tower,<br>Moti Doongri Rd, Adarsh Nagar,<br>Jaipur,
+                                    Rajasthan 302004</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Hours</h4>
+                                <p>Opens daily at 12:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+917303593339">073035 93339</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                                    <path d="M7 15h0M2 9.5h20" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Payments</h4>
+                                <p>Credit/Debit Cards, NFC, UPI</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Parking</h4>
+                                <p>Free parking lot & Valet available</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://www.instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.google.com/maps?cid=PLACE_ID" target="_blank" class="social-link"
+                            aria-label="Google Maps">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0C7.802 0 4 3.403 4 7.602 4 11.8 7.469 16.812 12 24c4.531-7.188 8-12.2 8-16.398C20 3.403 16.199 0 12 0zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/917303593339" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper fade-in-right">
+                    <h3>Reserve Your Table</h3>
+                    <p>Fill in the details below and we'll confirm your booking shortly.</p>
+
+                    <form class="contact-form" id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select guests</option>
+                                    <option value="1-2">1-2 Guests</option>
+                                    <option value="3-4">3-4 Guests</option>
+                                    <option value="5-6">5-6 Guests</option>
+                                    <option value="7-10">7-10 Guests</option>
+                                    <option value="10+">10+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="seating">Seating Preference</label>
+                                <select id="seating" name="seating">
+                                    <option value="">No preference</option>
+                                    <option value="indoor">Indoor</option>
+                                    <option value="outdoor">Outdoor / Garden</option>
+                                    <option value="bar">Bar Seating</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Special Requests (Optional)</label>
+                            <textarea id="message" name="message"
+                                placeholder="Birthday celebration, anniversary, dietary requirements..."></textarea>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Request Reservation
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.5!2d75.7985!3d26.8898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db5e8d8c0d0a9%3A0x5e5e5e5e5e5e5e5e!2sClock%20Tower%20Jaipur%20%7C%20Bar%20%26%20Kitchen!5e0!3m2!1sen!2sin!4v1234567890"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Clock Tower Jaipur Location">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Clock <span>Tower</span></a>
+                    <p>A premium bar & kitchen in the heart of Jaipur, offering craft cocktails, live music, and an
+                        unforgettable dining experience in our elegant garden setting.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#highlights">Experience</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Dine-in</a></li>
+                        <li><a href="#contact">Takeaway</a></li>
+                        <li><a href="#contact">Delivery</a></li>
+                        <li><a href="#contact">Private Events</a></li>
+                        <li><a href="#contact">Reservations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Hours</h4>
+                    <div class="footer-hours">
+                        <span><strong>Mon - Sun</strong></span>
+                        <span>12:00 PM onwards</span>
+                        <span style="margin-top: 12px;"><strong>Contact</strong></span>
+                        <span>073035 93339</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Clock Tower Jaipur | Bar & Kitchen. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+            <img src="" alt="Gallery Image" id="lightboxImg">
+            <button class="lightbox-nav lightbox-next" id="lightboxNext">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
